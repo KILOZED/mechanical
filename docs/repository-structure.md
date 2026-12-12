@@ -4,7 +4,7 @@
 
 This document defines the directory structure and organizational conventions for the KILOZED mechanical design repository.
 
-The repository is organized by mechanical component, with each component containing its respective native CAD source files, interchange models, and additive manufacturing files.
+The repository is organized by product and then by mechanical component. Each component contains its native CAD source files, interchange models, and additive manufacturing files.
 
 ## Directory Structure
 
@@ -13,23 +13,26 @@ The following represents the intended repository structure. Directories are crea
 ```text
 mechanical/
 ├── models/
-│   ├── case/
-│   │   ├── creo/
-│   │   ├── step/
-│   │   └── stl/
-│   ├── keyboard-bezel/
-│   │   ├── creo/
-│   │   ├── step/
-│   │   └── stl/
-│   ├── top-hatch/
-│   │   ├── creo/
-│   │   ├── step/
-│   │   └── stl/
-│   └── badge/
-│       ├── creo/
-│       ├── step/
-│       └── stl/
-├── assembly/
+│   └── classic/
+│       ├── case/
+│       │   ├── creo/
+│       │   ├── step/
+│       │   └── stl/
+│       ├── keyboard-bezel/
+│       │   ├── creo/
+│       │   ├── step/
+│       │   └── stl/
+│       ├── top-hatch/
+│       │   ├── creo/
+│       │   ├── step/
+│       │   └── stl/
+│       ├── badge/
+│       │   ├── creo/
+│       │   ├── step/
+│       │   └── stl/
+│       └── assembly/
+│           ├── creo/
+│           └── step/
 ├── docs/
 │   ├── interfaces/
 │   ├── manufacturing/
@@ -44,14 +47,26 @@ mechanical/
 └── README.md
 ```
 
+## Products
+
+| Directory          | Product                                                                   |
+| ------------------ | ------------------------------------------------------------------------- |
+| `models/classic/`  | KILOZED (Classic).                                                        |
+| `models/enhanced/` | KILOZED E (Enhanced). Created when Enhanced mechanical designs exist.     |
+
+Classic and Enhanced share no mechanical components. Each product directory contains a complete, independent set of component designs and the product's mechanical assembly. If a component is later verified as common to both products, it will be maintained once in `models/common/`.
+
 ## Mechanical Components
 
-| Directory                | Description                                                                                                 |
-| ------------------------ | ----------------------------------------------------------------------------------------------------------- |
-| `models/case/`           | Monobody enclosure accommodating the motherboard, ZX-Wespi carrier board, keyboard assembly, and top hatch. |
-| `models/keyboard-bezel/` | Integrated key switch mounting plate, keyboard PCB bezel, and keyboard assembly mounting frame.             |
-| `models/top-hatch/`      | Press-fit access cover incorporating an opening for the KILOZED badge.                                      |
-| `models/badge/`          | Decorative KILOZED identification plate.                                                                    |
+Each product directory contains the following component directories.
+
+| Directory         | Description                                                                                                 |
+| ----------------- | ----------------------------------------------------------------------------------------------------------- |
+| `case/`           | Monobody enclosure accommodating the motherboard, ZX-Wespi carrier board, keyboard assembly, and top hatch. |
+| `keyboard-bezel/` | Integrated key switch mounting plate, keyboard PCB bezel, and keyboard assembly mounting frame.             |
+| `top-hatch/`      | Press-fit access cover incorporating an opening for the KILOZED badge.                                      |
+| `badge/`          | Decorative KILOZED identification plate.                                                                    |
+| `assembly/`       | Product-level mechanical assembly models referencing the product's components.                              |
 
 ## Model Formats
 
@@ -69,7 +84,6 @@ Additional format-specific directories may be introduced as required.
 
 | Directory             | Purpose                                                                                 |
 | --------------------- | --------------------------------------------------------------------------------------- |
-| `assembly/`           | Mechanical assembly models and assembly-level CAD files.                                |
 | `docs/`               | Engineering and project documentation.                                                  |
 | `docs/interfaces/`    | Mechanical interface specifications, mating dimensions, and compatibility requirements. |
 | `docs/manufacturing/` | Manufacturing instructions, material specifications, tolerances, and print settings.    |
@@ -82,14 +96,16 @@ Additional format-specific directories may be introduced as required.
 | `README.md`       | Project introduction and documentation navigation.                                |
 | `CHANGELOG.md`    | Record of released mechanical design changes.                                     |
 | `CONTRIBUTING.md` | Guidelines for contributing to the mechanical designs.                            |
-| `manifest.yaml`   | Machine-readable mechanical assembly configuration and component revisions.       |
-| `LICENSE`         | Applicable licensing terms.                                                       |
+| `manifest.yaml`   | Proposed machine-readable component and revision list. Scope to be established.   |
+| `LICENSE`         | Complete CERN-OHL-S-2.0 license text.                                             |
 | `.gitattributes`  | Git file handling and Git LFS configuration.                                      |
 | `.gitignore`      | Exclusion rules for temporary, generated, and application-specific working files. |
 
 ## Organizational Conventions
 
 - Directory names use lowercase kebab-case.
+- Mechanical designs are organized by product, then by component.
+- Each product's components and mechanical assembly are maintained within its product directory.
 - Each mechanical component has a dedicated directory.
 - Native CAD source files are distinguished from exported geometry.
 - Exported models must correspond to an identifiable source revision.
