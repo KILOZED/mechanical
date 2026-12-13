@@ -15,23 +15,23 @@ mechanical/
 ├── models/
 │   └── classic/
 │       ├── case/
-│       │   ├── creo/
+│       │   ├── freecad/
 │       │   ├── step/
 │       │   └── stl/
 │       ├── keyboard-bezel/
-│       │   ├── creo/
+│       │   ├── freecad/
 │       │   ├── step/
 │       │   └── stl/
 │       ├── top-hatch/
-│       │   ├── creo/
+│       │   ├── freecad/
 │       │   ├── step/
 │       │   └── stl/
 │       ├── badge/
-│       │   ├── creo/
+│       │   ├── freecad/
 │       │   ├── step/
 │       │   └── stl/
 │       └── assembly/
-│           ├── creo/
+│           ├── freecad/
 │           └── step/
 ├── docs/
 │   ├── interfaces/
@@ -70,11 +70,10 @@ Each product directory contains the following component directories.
 
 | Directory  | Purpose                                                                                  |
 | ---------- | ---------------------------------------------------------------------------------------- |
-| `creo/`    | Authoritative native Pro/ENGINEER or Creo CAD source files.                              |
 | `step/`    | Vendor-neutral solid geometry for CAD interoperability.                                  |
 | `stl/`     | Tessellated geometry for additive manufacturing.                                         |
 | `3mf/`     | Additive manufacturing models, including color or material assignments where applicable. |
-| `freecad/` | Independently maintained editable FreeCAD models, where available.                       |
+| `freecad/` | Authoritative FreeCAD source models.                                                     |
 
 Additional format-specific directories may be introduced as required.
 
@@ -105,6 +104,8 @@ Additional format-specific directories may be introduced as required.
 - Each mechanical component has a dedicated directory.
 - Native CAD source files are distinguished from exported geometry.
 - Exported files are named after their part number in lowercase, for example `kz-00003.stl`.
+- Print-ready files add `-print`, for example `kz-00004-print.3mf`.
+- Proprietary CAD files are not published.
 - Product configurations and component revisions are defined in the system repository, not in this repository.
 - Exported models must correspond to an identifiable source revision.
 - Historical revisions are maintained through Git rather than duplicated in version-specific directories.

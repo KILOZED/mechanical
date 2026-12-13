@@ -7,3 +7,7 @@ All notable changes to the KILOZED mechanical designs are documented in this fil
 ### Added
 
 - Repository documentation, structure, and licensing.
+
+### Changed
+
+- FreeCAD models adopted as the authoritative mechanical source format. Proprietary CAD files are not published.

@@ -24,10 +24,11 @@ The keyboard bezel is maintained in this repository because it forms an integral
 
 ## CAD and Manufacturing Formats
 
-- **Pro/ENGINEER / Creo** — Authoritative parametric CAD source files.
+- **FreeCAD** — Authoritative parametric source models.
 - **STEP** — Vendor-neutral solid models for CAD interoperability.
-- **STL / 3MF** — Models for additive manufacturing.
-- **FreeCAD** — Independently maintained editable models, where available.
+- **STL / 3MF** — Models for additive manufacturing, including print-ready files with orientation and support fins where available.
+
+The Classic designs were originally developed in Pro/ENGINEER / Creo. They are published as verified parametric FreeCAD recreations, which are the design authority from verification onward. See [Design Repository Conventions](https://github.com/KILOZED/system/blob/main/docs/design-repository-conventions.md#mechanical-source-models).
 
 ## Documentation
 

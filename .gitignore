@@ -1,10 +1,6 @@
 # macOS
 .DS_Store
 
-# Creo session files
-trail.txt*
-std.out
-
 # FreeCAD backups
 *.FCBak
 *.FCStd1
