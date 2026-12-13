@@ -41,8 +41,6 @@ mechanical/
 ├── .gitattributes
 ├── .gitignore
 ├── CHANGELOG.md
-├── CONTRIBUTING.md
-├── manifest.yaml
 ├── LICENSE
 └── README.md
 ```
@@ -95,10 +93,8 @@ Additional format-specific directories may be introduced as required.
 | ----------------- | --------------------------------------------------------------------------------- |
 | `README.md`       | Project introduction and documentation navigation.                                |
 | `CHANGELOG.md`    | Record of released mechanical design changes.                                     |
-| `CONTRIBUTING.md` | Guidelines for contributing to the mechanical designs.                            |
-| `manifest.yaml`   | Proposed machine-readable component and revision list. Scope to be established.   |
 | `LICENSE`         | Complete CERN-OHL-S-2.0 license text.                                             |
-| `.gitattributes`  | Git file handling and Git LFS configuration.                                      |
+| `.gitattributes`  | File type handling. Git LFS is not used.                                          |
 | `.gitignore`      | Exclusion rules for temporary, generated, and application-specific working files. |
 
 ## Organizational Conventions
@@ -108,8 +104,12 @@ Additional format-specific directories may be introduced as required.
 - Each product's components and mechanical assembly are maintained within its product directory.
 - Each mechanical component has a dedicated directory.
 - Native CAD source files are distinguished from exported geometry.
+- Exported files are named after their part number in lowercase, for example `kz-00003.stl`.
+- Product configurations and component revisions are defined in the system repository, not in this repository.
 - Exported models must correspond to an identifiable source revision.
 - Historical revisions are maintained through Git rather than duplicated in version-specific directories.
 - Empty directories are not maintained.
 - Additional directories and file formats are introduced as required.
 - This document is updated whenever the repository structure or organizational conventions change.
+
+Conventions common to all design repositories are defined in [Design Repository Conventions](https://github.com/KILOZED/system/blob/main/docs/design-repository-conventions.md).

@@ -1,0 +1,17 @@
+# Normalize line endings of text files.
+* text=auto
+
+# Native CAD files
+*.prt binary
+*.prt.* binary
+*.asm binary
+*.asm.* binary
+*.drw binary
+*.drw.* binary
+*.FCStd binary
+
+# Exported files
+*.stl binary
+*.3mf binary
+*.step -diff
+*.stp -diff

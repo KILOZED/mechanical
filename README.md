@@ -32,6 +32,8 @@ The keyboard bezel is maintained in this repository because it forms an integral
 ## Documentation
 
 - [Repository Structure](docs/repository-structure.md)
+- [Changelog](CHANGELOG.md)
+- [Design Repository Conventions](https://github.com/KILOZED/system/blob/main/docs/design-repository-conventions.md)
 
 ## Development Status
 
@@ -43,7 +45,9 @@ The KILOZED mechanical designs and associated documentation are licensed under t
 
 SPDX-License-Identifier: `CERN-OHL-S-2.0`
 
-The KILOZED name and logo are subject to separate branding and trademark policies.
+Copyright 2026 Code Surfer LLC and KILOZED contributors.
+
+The license does not grant any rights to the KILOZED name or logo.
 
 ## Project Links
 
