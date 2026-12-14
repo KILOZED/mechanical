@@ -38,6 +38,10 @@ mechanical/
 │   ├── manufacturing/
 │   └── repository-structure.md
 ├── images/
+│   └── classic/
+├── tools/
+│   ├── render-thumbnails.py
+│   └── requirements.txt
 ├── .gitattributes
 ├── .gitignore
 ├── CHANGELOG.md
@@ -85,6 +89,8 @@ Additional format-specific directories may be introduced as required.
 | `docs/interfaces/`    | Mechanical interface specifications, mating dimensions, and compatibility requirements. |
 | `docs/manufacturing/` | Manufacturing instructions, material specifications, tolerances, and print settings.    |
 | `images/`             | Mechanical design photographs, illustrations, and CAD renders.                          |
+| `images/classic/`     | Renders of the Classic parts, generated from the STL files by `tools/render-thumbnails.py`. |
+| `tools/`              | Scripts for working with the models. Python requirements are in `tools/requirements.txt`. |
 
 ## Repository Configuration Files
 

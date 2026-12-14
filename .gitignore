@@ -1,6 +1,9 @@
 # macOS
 .DS_Store
 
+# Python virtual environments
+.venv/
+
 # FreeCAD backups
 *.FCBak
 *.FCStd1

@@ -13,12 +13,14 @@ Classic and Enhanced share no mechanical components: each product has its own ca
 
 ## Mechanical Components
 
-| Component      | Classic Part Number | Description                                                                      |
-| -------------- | ------------------- | -------------------------------------------------------------------------------- |
-| Monobody Case  | KZ-00003            | Main enclosure accommodating the electronics and keyboard assembly.              |
-| Keyboard Bezel | KZ-00004            | Integrated key switch mounting plate, PCB surround, and keyboard mounting frame. |
-| Top Hatch      | KZ-00005            | Press-fit access cover for the internal electronics.                             |
-| Badge          | KZ-00006            | Decorative KILOZED identification plate.                                         |
+| Component      | Classic Part Number | Description                                                                      | Render |
+| -------------- | ------------------- | -------------------------------------------------------------------------------- | ------ |
+| Monobody Case  | KZ-00003            | Main enclosure accommodating the electronics and keyboard assembly.              | <img src="images/classic/kz-00003.png" alt="Render of the KILOZED Classic monobody case" width="240"> |
+| Keyboard Bezel | KZ-00004            | Integrated key switch mounting plate, PCB surround, and keyboard mounting frame. | <img src="images/classic/kz-00004.png" alt="Render of the KILOZED Classic keyboard bezel" width="240"> |
+| Top Hatch      | KZ-00005            | Press-fit access cover for the internal electronics.                             | <img src="images/classic/kz-00005.png" alt="Render of the KILOZED Classic top hatch" width="240"> |
+| Badge          | KZ-00006            | Decorative KILOZED identification plate.                                         | <img src="images/classic/kz-00006.png" alt="Render of the KILOZED Classic badge" width="240"> |
+
+The renders are generated from the published STL files by [`tools/render-thumbnails.py`](tools/render-thumbnails.py). The badge lettering is shown in black for legibility.
 
 The keyboard bezel is maintained in this repository because it forms an integral interface with the enclosure. It is also a constituent of the keyboard assembly; keyboard documentation references the bezel design here rather than duplicating it.
 

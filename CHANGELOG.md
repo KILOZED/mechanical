@@ -12,6 +12,7 @@ All notable changes to the KILOZED mechanical designs are documented in this fil
 - History and status of the Classic parts in the README: designers, original CAD, checks, and test printing.
 - Issue forms for print reports, problem reports, and suggestions.
 - Contributing guidelines for the mechanical designs.
+- Renders of the Classic parts in the README, and `tools/render-thumbnails.py`, which generates them from the STL files.
 
 ### Changed
 
