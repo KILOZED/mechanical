@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: CERN-OHL-S-2.0
 # Copyright 2026 Code Surfer LLC and KILOZED contributors.
-"""Render thumbnail images of the KILOZED Classic parts from their STL files.
+"""Render thumbnail images of the KILOZED parts from their STL files.
 
 Each image is named after the part number, for example kz-00003.png.
 Each part is rendered in neutral grey on white, 1200 x 800 pixels, with a
