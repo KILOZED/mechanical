@@ -7,6 +7,8 @@ All notable changes to the KILOZED mechanical designs are documented in this fil
 ### Added
 
 - Repository documentation, structure, and licensing.
+- Development FreeCAD source models with STEP and STL exports for the Classic monobody case (KZ-00003), keyboard bezel (KZ-00004), top hatch (KZ-00005), and badge (KZ-00006).
+- Badge lettering built from the glyph data of [Zeddy](https://github.com/KILOZED/zeddy-font) v1.0.
 
 ### Changed
 
