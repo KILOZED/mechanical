@@ -1,0 +1,27 @@
+name: Problem report
+description: Report a design, fit, print, or assembly problem.
+labels: ["problem"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Affected item
+      description: Part number and revision if known, for example KZ-00003 rev A, or the file name.
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Manufacturing and assembly details
+      description: Printer, material, slicer settings, or other hardware involved, where relevant.
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Photos or additional information

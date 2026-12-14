@@ -1,0 +1,16 @@
+name: Suggestion
+description: Propose an improvement to a design or its documentation.
+labels: ["suggestion"]
+body:
+  - type: input
+    id: item
+    attributes:
+      label: Affected item
+      description: Part number, file, or document, if applicable.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Suggestion
+      description: What would you change, and why?
+    validations:
+      required: true

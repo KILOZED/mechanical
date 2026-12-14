@@ -22,9 +22,42 @@ Classic and Enhanced share no mechanical components: each product has its own ca
 
 The keyboard bezel is maintained in this repository because it forms an integral interface with the enclosure. It is also a constituent of the keyboard assembly; keyboard documentation references the bezel design here rather than duplicating it.
 
+## History and Status
+
+### Where the Designs Come From
+
+| Component      | Part Number | Designed by                                       | Original CAD | Published FreeCAD source                    |
+| -------------- | ----------- | ------------------------------------------------- | ------------ | ------------------------------------------- |
+| Monobody Case  | KZ-00003    | Misha Schmied                                     | Pro/ENGINEER | Recreation                                  |
+| Keyboard Bezel | KZ-00004    | Ingo Schmied                                      | FreeCAD      | Original design                             |
+| Top Hatch      | KZ-00005    | Misha Schmied; badge notch added by Ingo Schmied  | Pro/ENGINEER | Recreation, with the badge notch added      |
+| Badge          | KZ-00006    | Ingo Schmied                                      | FreeCAD      | Original design, lettering from [Zeddy](https://github.com/KILOZED/zeddy-font) |
+
+The case and top hatch were designed in Pro/ENGINEER, a proprietary CAD system, so their original files are not published. Instead, they have been rebuilt as parametric FreeCAD models, which anyone can open and change with free software. The keyboard bezel and badge were designed in FreeCAD from the start.
+
+### Current State
+
+| Component      | Export check | Checked against original | Test print and fit                                                                                       | Released revision |
+| -------------- | ------------ | ------------------------ | -------------------------------------------------------------------------------------------------------- | ----------------- |
+| Monobody Case  | Passed       | Pending                  | The original Pro/ENGINEER design has been printed and fitted. The FreeCAD recreation has not been printed yet. | None yet          |
+| Keyboard Bezel | Passed       | Not applicable           | Printed and fitted as published.                                                                         | None yet          |
+| Top Hatch      | Passed       | Pending                  | An earlier version was printed and fitted; it was too wide. The published model fixes the width but has not been printed yet. It still needs manual finishing after printing. | None yet          |
+| Badge          | Passed       | Not applicable           | Printed and fitted with earlier lettering. The current lettering has not been printed yet.              | None yet          |
+
+All files are **development files** and may change. Of the published files, only the keyboard bezel has been printed and fitted as it is. You are welcome to print the others, but expect fit problems.
+
+- **Export check:** each STEP and STL file was compared with its FreeCAD model, using FreeCAD with the help of Claude Code. Each contains one valid solid, the volumes agree within 0.002 %, and each STL is closed. This shows that the files match each other, not that they match the original design.
+- **Checked against original:** a FreeCAD recreation is compared with a STEP export of the original Pro/ENGINEER design: overall dimensions within 0.05 mm, volume within 0.1 %, and no unintended differences. The badge notch in the top hatch is an intended difference. Only then does the recreation become the design authority. The keyboard bezel and badge were designed in FreeCAD, so they have no other original.
+- **Test print and fit:** the published files have been printed and fitted together with the parts they mate with. A print of the original design or of an earlier version does not count.
+- **Released revision:** a part becomes revision A once it has passed these checks. Its files are then fixed under a Git tag, for example `kz-00003-a`, and print-ready files with orientation and support fins are added.
+
+### How to Help
+
+Print a part and tell us how it went, or report a problem or suggestion: open an [issue in this repository](https://github.com/KILOZED/mechanical/issues/new/choose) and choose **Print report**, **Problem report**, or **Suggestion**. Changes to the models are welcome as pull requests. See the [contributing guidelines](https://github.com/KILOZED/.github/blob/main/CONTRIBUTING.md).
+
 ## Downloads
 
-The following KILOZED Classic files are development files: they are not yet released revisions and may change. The FreeCAD models have not yet been verified against the reference STEP exports of the original Creo designs.
+The following KILOZED Classic files are development files. See [History and Status](#history-and-status).
 
 | Component      | Part Number | FreeCAD                                                                | STEP                                                              | STL                                                            |
 | -------------- | ----------- | ---------------------------------------------------------------------- | ----------------------------------------------------------------- | -------------------------------------------------------------- |
@@ -41,17 +74,13 @@ All files use millimeters. Print-ready files, oriented and with support fins, wi
 - **STEP** — Vendor-neutral solid models for CAD interoperability.
 - **STL / 3MF** — Models for additive manufacturing, including print-ready files with orientation and support fins where available.
 
-The Classic designs were originally developed in Pro/ENGINEER / Creo. They are published as parametric FreeCAD recreations, each of which becomes the design authority once verified. See [Design Repository Conventions](https://github.com/KILOZED/system/blob/main/docs/design-repository-conventions.md#mechanical-source-models).
+FreeCAD recreations of designs from proprietary CAD follow the rules in [Design Repository Conventions](https://github.com/KILOZED/system/blob/main/docs/design-repository-conventions.md#mechanical-source-models).
 
 ## Documentation
 
 - [Repository Structure](docs/repository-structure.md)
 - [Changelog](CHANGELOG.md)
 - [Design Repository Conventions](https://github.com/KILOZED/system/blob/main/docs/design-repository-conventions.md)
-
-## Development Status
-
-KILOZED is under active development. Mechanical designs, manufacturing resources, and documentation will be published as they become available.
 
 ## License
 

@@ -1,0 +1,69 @@
+name: Print report
+description: Report a test print and fit check of a KILOZED part.
+labels: ["print-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for printing a KILOZED part. Every report helps a part reach revision A, whether the print went well or not.
+  - type: dropdown
+    id: part
+    attributes:
+      label: Part
+      options:
+        - KZ-00003 Monobody Case (Classic)
+        - KZ-00004 Keyboard Bezel (Classic)
+        - KZ-00005 Top Hatch (Classic)
+        - KZ-00006 Badge (Classic)
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: File version
+      description: Revision if released, otherwise the commit you downloaded or the download date.
+      placeholder: For example 8e9d9a0 or 2026-12-14
+    validations:
+      required: true
+  - type: dropdown
+    id: file
+    attributes:
+      label: File used
+      options:
+        - STL
+        - STEP
+        - FreeCAD model, exported myself
+        - Print-ready file
+    validations:
+      required: true
+  - type: textarea
+    id: setup
+    attributes:
+      label: Printer, material, and slicer settings
+      description: Printer, material, slicer, layer height, walls, infill, and anything else you changed.
+    validations:
+      required: true
+  - type: textarea
+    id: orientation
+    attributes:
+      label: Orientation and supports
+    validations:
+      required: true
+  - type: checkboxes
+    id: result
+    attributes:
+      label: Result
+      options:
+        - label: The part printed without failures.
+        - label: The part fits the parts it mates with.
+        - label: No manual finishing was needed.
+  - type: textarea
+    id: notes
+    attributes:
+      label: Problems and observations
+      description: What went wrong or needed finishing, and anything you would change.
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag photos of the print and of the fit here.
