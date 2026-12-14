@@ -11,6 +11,7 @@ All notable changes to the KILOZED mechanical designs are documented in this fil
 - Badge lettering built from the glyph data of [Zeddy](https://github.com/KILOZED/zeddy-font) v1.0.
 - History and status of the Classic parts in the README: designers, original CAD, checks, and test printing.
 - Issue forms for print reports, problem reports, and suggestions.
+- Contributing guidelines for the mechanical designs.
 
 ### Changed
 

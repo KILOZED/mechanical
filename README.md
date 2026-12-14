@@ -53,7 +53,7 @@ All files are **development files** and may change. Of the published files, only
 
 ### How to Help
 
-Print a part and tell us how it went, or report a problem or suggestion: open an [issue in this repository](https://github.com/KILOZED/mechanical/issues/new/choose) and choose **Print report**, **Problem report**, or **Suggestion**. Changes to the models are welcome as pull requests. See the [contributing guidelines](https://github.com/KILOZED/.github/blob/main/CONTRIBUTING.md).
+Print a part and tell us how it went, or report a problem or suggestion: open an [issue in this repository](https://github.com/KILOZED/mechanical/issues/new/choose) and choose **Print report**, **Problem report**, or **Suggestion**. Changes to the models are welcome as pull requests. See [Contributing](CONTRIBUTING.md).
 
 ## Downloads
 
@@ -78,6 +78,7 @@ FreeCAD recreations of designs from proprietary CAD follow the rules in [Design 
 
 ## Documentation
 
+- [Contributing](CONTRIBUTING.md)
 - [Repository Structure](docs/repository-structure.md)
 - [Changelog](CHANGELOG.md)
 - [Design Repository Conventions](https://github.com/KILOZED/system/blob/main/docs/design-repository-conventions.md)
