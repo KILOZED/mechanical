@@ -17,7 +17,7 @@ FreeCAD files cannot be merged. Two pull requests that change the same model can
 - Keep the model self-contained: no references to fonts, images, or other files outside the model, and no imported working geometry that the design does not use.
 - Leave the document properties unchanged: License `CERN-OHL-S-2.0`, the CERN-OHL version 2 License URL, Company `Code Surfer LLC`, and empty Created By and Last Modified By. If FreeCAD's **Set on save** option under Settings → General → Document is enabled, check these properties after saving.
 - Regenerate the STEP and the binary STL from the changed model and commit them in the same pull request, under the existing names (`kz-NNNNN.step`, `kz-NNNNN.stl`).
-- Regenerate the renders with `tools/render-thumbnails.py` and commit the changed images in `images/classic/`. The website uses the same renders; see "Updating the part renders" in the landing-page README.
+- Regenerate the renders with `tools/render-thumbnails.py` and commit the changed images in `images/classic/`. The maintainers update the website from these renders.
 - Do not commit FreeCAD backup files (`*.FCBak`); they are ignored.
 - Files larger than 50 MB need agreement before they are added.
 
