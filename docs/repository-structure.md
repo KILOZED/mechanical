@@ -31,6 +31,7 @@ mechanical/
 │       │   ├── step/
 │       │   └── stl/
 │       └── assembly/
+│           ├── bom/
 │           ├── freecad/
 │           └── step/
 ├── docs/
@@ -42,6 +43,9 @@ mechanical/
 ├── tools/
 │   ├── render-thumbnails.py
 │   └── requirements.txt
+├── .github/
+│   └── workflows/
+│       └── validate.yml
 ├── .gitattributes
 ├── .gitignore
 ├── CHANGELOG.md
@@ -78,6 +82,7 @@ Each product directory contains the following component directories.
 | `stl/`     | Tessellated geometry for additive manufacturing.                                         |
 | `3mf/`     | Additive manufacturing models, including color or material assignments where applicable. |
 | `freecad/` | Authoritative FreeCAD source models.                                                     |
+| `bom/`     | Bill of materials of the assembly, as defined in the system repository's [Bills of Materials](https://github.com/KILOZED/system/blob/main/docs/bills-of-materials.md). |
 
 Additional format-specific directories may be introduced as required.
 
