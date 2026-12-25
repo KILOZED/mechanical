@@ -13,6 +13,7 @@ All notable changes to the KILOZED mechanical designs are documented in this fil
 - Issue forms for print reports, problem reports, and suggestions.
 - Contributing guidelines for the mechanical designs.
 - Renders of the Classic parts in the README, and `tools/render-thumbnails.py`, which generates them from the STL files.
+- Bill of materials of the Classic mechanical assembly (KZ-00002), validated against the part registry on every push and pull request.
 
 ### Changed
 
