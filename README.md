@@ -11,6 +11,22 @@ Mechanical designs, native CAD source files, interchange models, and additive ma
 
 Classic and Enhanced share no mechanical components: each product has its own case, keyboard bezel, top hatch, and badge. Product definitions are maintained in the [system repository](https://github.com/KILOZED/system/blob/main/docs/product-architecture.md).
 
+KILOZED keeps its current design. Suggestions that fix a problem or improve fit, printing, or assembly go into its revisions. New features are collected for KILOZED E. See [Design Scope](https://github.com/KILOZED/system/blob/main/docs/product-architecture.md#design-scope).
+
+The ZXpand cannot be fitted to KILOZED: the shape of the case and the position of the VGA port do not allow it. Support for it is being considered for KILOZED E.
+
+## How to Help
+
+Print a part and tell us how it went, report a problem, or suggest an improvement:
+
+1. Open a [new issue](https://github.com/KILOZED/mechanical/issues/new/choose) in this repository. You need a free GitHub account.
+2. Choose **Print report**, **Problem report**, or **Suggestion**.
+3. Fill in the form, and drag your photos into it.
+
+No GitHub account? Email [kilozed@codesurfer.dev](mailto:kilozed@codesurfer.dev) with your photos, and say whether we may post them, with your name or without it, in a public issue.
+
+Changes to the models are welcome as pull requests. See [Contributing](CONTRIBUTING.md).
+
 ## Mechanical Components
 
 | Component      | Classic Part Number | Description                                                                      | Render |
@@ -52,10 +68,6 @@ All files are **development files** and may change. Of the published files, only
 - **Checked against original:** a FreeCAD recreation is compared with a STEP export of the original Pro/ENGINEER design: overall dimensions within 0.05 mm, volume within 0.1 %, and no unintended differences. The badge notch in the top hatch is an intended difference. Only then does the recreation become the design authority. The keyboard bezel and badge were designed in FreeCAD, so they have no other original.
 - **Test print and fit:** the published files have been printed and fitted together with the parts they mate with. A print of the original design or of an earlier version does not count.
 - **Released revision:** a part becomes revision A once it has passed these checks. Its files are then fixed under a Git tag, for example `kz-00003-a`, and print-ready files with orientation and support fins are added.
-
-### How to Help
-
-Print a part and tell us how it went, or report a problem or suggestion: open an [issue in this repository](https://github.com/KILOZED/mechanical/issues/new/choose) and choose **Print report**, **Problem report**, or **Suggestion**. Changes to the models are welcome as pull requests. See [Contributing](CONTRIBUTING.md).
 
 ## Downloads
 
