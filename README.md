@@ -13,7 +13,7 @@ Classic and Enhanced share no mechanical components: each product has its own ca
 
 KILOZED keeps its current design. Suggestions that fix a problem or improve fit, printing, or assembly go into its revisions. New features are collected for KILOZED E in [Ideas for KILOZED E](https://github.com/KILOZED/mechanical/issues/8). See [Design Scope](https://github.com/KILOZED/system/blob/main/docs/product-architecture.md#design-scope).
 
-The ZXpand cannot be fitted to KILOZED: the shape of the case and the position of the VGA port do not allow it. Support for it is being considered for KILOZED E.
+The ZXpand cannot be fitted directly to KILOZED: the shape of the case and the position of the VGA port do not allow it. A bus extender card, now a prototype, will connect the ZXpand and other expansion devices outside the case, with KILOZED unchanged. It will be published as open-source hardware. Support for the ZXpand is also being considered for KILOZED E.
 
 ## How to Help
 
