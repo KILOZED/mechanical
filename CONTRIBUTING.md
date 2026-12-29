@@ -6,6 +6,10 @@ Thank you for your interest in the KILOZED mechanical designs. The [organization
 
 The most useful contribution right now is a test print. See the pinned [call for test prints](https://github.com/KILOZED/mechanical/issues/1), then open a [print report](https://github.com/KILOZED/mechanical/issues/new?template=print-report.yml), whether the print went well or not. State the commit or download date of the files you printed.
 
+## Suggestions
+
+KILOZED keeps its current design: suggestions that fix a problem or improve fit, printing, or assembly go into its revisions. New features, such as room for a ZXpand, are collected for KILOZED E. Open a [suggestion](https://github.com/KILOZED/mechanical/issues/new?template=suggestion.yml) and choose the product it is for. See [Design Scope](https://github.com/KILOZED/system/blob/main/docs/product-architecture.md#design-scope).
+
 ## Before Changing a Model
 
 FreeCAD files cannot be merged. Two pull requests that change the same model cannot both be accepted without one of them being redone. Open an issue first and say which model you intend to change, so that work is not duplicated.

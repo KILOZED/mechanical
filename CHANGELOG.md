@@ -17,4 +17,6 @@ All notable changes to the KILOZED mechanical designs are documented in this fil
 
 ### Changed
 
+- README: How to Help is its own section near the top, with steps, photos, and an email address for people without a GitHub account. The README and contributing guidelines state the design scope: KILOZED keeps its current design, new features are collected for KILOZED E, and the ZXpand cannot be fitted to KILOZED.
+- Suggestion form asks which product the suggestion is for and has a photos field.
 - FreeCAD models adopted as the authoritative mechanical source format. Proprietary CAD files are not published.

@@ -1,7 +1,20 @@
 name: Suggestion
-description: Propose an improvement to a design or its documentation.
+description: Propose an improvement to a design or its documentation, or a feature for KILOZED E.
 labels: ["suggestion"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        KILOZED keeps its current design. Fixes and improvements to fit, printing, and assembly go into its revisions. New features, such as room for a ZXpand, are collected for KILOZED E. See [Design Scope](https://github.com/KILOZED/system/blob/main/docs/product-architecture.md#design-scope).
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      options:
+        - "KILOZED: fix, or better fit, printing, or assembly"
+        - "KILOZED E: new feature"
+    validations:
+      required: true
   - type: input
     id: item
     attributes:
@@ -14,3 +27,8 @@ body:
       description: What would you change, and why?
     validations:
       required: true
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Drag photos or sketches here.
