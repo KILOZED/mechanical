@@ -82,6 +82,22 @@ The following KILOZED files are development files. See [History and Status](#his
 
 All files use millimeters. Print-ready files, oriented and with support fins, will follow.
 
+## Removing the Top Hatch
+
+The top hatch is pressed into a ledge in the case. To lift it out, use a 2 mm hex key (Allen key) with a long arm of at least 50 mm.
+
+1. Find the small hole in the bottom of the case. It lies directly below the front right corner of the hatch, seen from the front with the case upright.
+2. Push the long arm of the hex key into the hole and straight up through the tube inside the case, holding the short arm as a handle.
+3. Push gently until the hatch lifts out of its ledge.
+
+To refit the hatch, press it back into the ledge.
+
+| The hole in the bottom of the case | The hex key in the tube, case shown see-through |
+| ---------------------------------- | ----------------------------------------------- |
+| <img src="images/classic/kz-00003-hatch-release-below.png" alt="The KILOZED case seen from below, with the hatch release hole circled in red" width="400"> | <img src="images/classic/kz-00003-hatch-release-key.png" alt="The KILOZED case shown see-through, with a 2 mm hex key pushed up through the tube to the hatch ledge" width="400"> |
+
+The hole is 3.0 mm in the model and usually prints a little smaller; a 2 mm hex key still fits. The images are generated from the case STL file by [`tools/render-hatch-release.py`](tools/render-hatch-release.py).
+
 ## CAD and Manufacturing Formats
 
 - **FreeCAD** — Authoritative parametric source models, saved with FreeCAD 1.1. Open them with FreeCAD 1.1 or later.
