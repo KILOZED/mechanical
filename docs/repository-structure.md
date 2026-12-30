@@ -58,7 +58,7 @@ mechanical/
 | Directory          | Product                                                                   |
 | ------------------ | ------------------------------------------------------------------------- |
 | `models/classic/`  | KILOZED (Classic).                                                        |
-| `models/enhanced/` | KILOZED E (Enhanced). Created when Enhanced mechanical designs exist.     |
+| `models/enhanced/` | KILOZED-E (Enhanced). Created when Enhanced mechanical designs exist.     |
 
 Classic and Enhanced share no mechanical components. Each product directory contains a complete, independent set of component designs and the product's mechanical assembly. If a component is later verified as common to both products, it will be maintained once in `models/common/`.
 
