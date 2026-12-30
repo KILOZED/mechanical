@@ -8,7 +8,7 @@ The most useful contribution right now is a test print. See the pinned [call for
 
 ## Suggestions
 
-KILOZED keeps its current design: suggestions that fix a problem or improve fit, printing, or assembly go into its revisions. New features, such as room for a ZXpand, are collected for KILOZED E in the pinned [Ideas for KILOZED E](https://github.com/KILOZED/mechanical/issues/8) issue: comment there, or open a [suggestion](https://github.com/KILOZED/mechanical/issues/new?template=suggestion.yml) and choose the product it is for. See [Design Scope](https://github.com/KILOZED/system/blob/main/docs/product-architecture.md#design-scope).
+KILOZED keeps its current design: suggestions that fix a problem or improve fit, printing, or assembly go into its revisions. New features, such as room for a ZXpand, are collected for KILOZED-E in the pinned [Ideas for KILOZED-E](https://github.com/KILOZED/mechanical/issues/8) issue: comment there, or open a [suggestion](https://github.com/KILOZED/mechanical/issues/new?template=suggestion.yml) and choose the product it is for. See [Design Scope](https://github.com/KILOZED/system/blob/main/docs/product-architecture.md#design-scope).
 
 ## Before Changing a Model
 

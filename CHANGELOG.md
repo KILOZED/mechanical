@@ -17,8 +17,9 @@ All notable changes to the KILOZED mechanical designs are documented in this fil
 
 ### Changed
 
+- The enhanced product is spelled KILOZED-E, with a hyphen.
 - README: the ZXpand cannot be fitted directly to KILOZED, and a bus extender card that connects it outside the case will be published as open-source hardware.
-- README and contributing guidelines link to the pinned [Ideas for KILOZED E](https://github.com/KILOZED/mechanical/issues/8) issue.
-- README: How to Help is its own section near the top, with steps, photos, and an email address for people without a GitHub account. The README and contributing guidelines state the design scope: KILOZED keeps its current design, new features are collected for KILOZED E, and the ZXpand cannot be fitted to KILOZED.
+- README and contributing guidelines link to the pinned [Ideas for KILOZED-E](https://github.com/KILOZED/mechanical/issues/8) issue.
+- README: How to Help is its own section near the top, with steps, photos, and an email address for people without a GitHub account. The README and contributing guidelines state the design scope: KILOZED keeps its current design, new features are collected for KILOZED-E, and the ZXpand cannot be fitted to KILOZED.
 - Suggestion form asks which product the suggestion is for and has a photos field.
 - FreeCAD models adopted as the authoritative mechanical source format. Proprietary CAD files are not published.
